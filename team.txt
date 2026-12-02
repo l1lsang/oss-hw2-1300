@@ -1,3 +1,3 @@
 project: oss-hw2-1300
 owner: gyeongmin
-status: main-gyeongmin
+status: merged-1300 by gyeongmin
